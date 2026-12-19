@@ -2,6 +2,17 @@
  "lebenszeichen": "2026-12",
  "meldungen": [
   {
+   "quelle": "Polizei Köln",
+   "titel": "POL-K: 261219-2-K Mutmaßliches Tötungsdelikt in Neuehrenfeld - Tatverdächtiger kehrt zum Tatort zurück und wird festgenommen",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413562",
+   "datum": "2026-12-19T14:42:01+01:00",
+   "anriss": "Während seiner Fluchtphase soll er gegen 16.20 Uhr an der Wendelinstraße in Müngersdorf unvermittelt einen 47-jährigen Fußgänger angegriffen und mit einem spitzen Gegenstand schwer verletzt haben. Der Geschädigte musste in eine Klinik eingeliefert werden. Er …",
+   "treffer": [
+    "Müngersdorf",
+    "Wendelinstraße"
+   ]
+  },
+  {
    "quelle": "Stadt Köln",
    "titel": "Kulturtermine des Monats Januar 2027",
    "link": "https://www.stadt-koeln.de/politik-und-verwaltung/presseservice/kulturtermine-des-monats-januar-2027",
